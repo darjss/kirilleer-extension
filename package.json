@@ -1,0 +1,33 @@
+{
+  "name": "latinaas kirilleer hurvuulegch",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compile": "tsc --noEmit",
+    "dev": "vite",
+    "build": "vite build",
+    "build:chrome": "BROWSER=chrome vite build",
+    "build:firefox": "BROWSER=firefox vite build"
+  },
+  "devDependencies": {
+    "@kobalte/core": "^0.13.11",
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/dom-view-transitions": "^1.0.6",
+    "@types/webextension-polyfill": "^0.10.0",
+    "autoprefixer": "^10.4.21",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "postcss": "^8.5.6",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss": "^4.1.13",
+    "typescript": "~5.6.3",
+    "vite": "^5.0.0",
+    "vite-plugin-solid": "^2.11.8",
+    "vite-plugin-web-extension": "^4.0.0",
+    "webextension-polyfill": "^0.10.0"
+  },
+  "dependencies": {
+    "solid-js": "^1.9.9"
+  }
+}
